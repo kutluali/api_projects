@@ -1,0 +1,46 @@
+{
+    "persons": [
+        {
+            "id": 1,
+            "isim": "Emre",
+            "erkekMi": true,
+            "sevdigiRenkler": [
+                "mavi",
+                "lacivert"
+            ],
+            "adress": [
+                {
+                    "il": "ankara",
+                    "ilce": "Çankaya",
+                    "tur": "ev"
+                },
+                {
+                    "il": "bursa",
+                    "ilce": "yıldırım",
+                    "tur": "iş"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "isim": "Ayşe",
+            "erkekMi": false,
+            "sevdigiRenkler": [
+                "mavi",
+                "lacivert"
+            ],
+            "adress": [
+                {
+                    "il": "Sinoop",
+                    "ilce": "Erfelek",
+                    "tur": "ev"
+                },
+                {
+                    "il": "bursa",
+                    "ilce": "yıldırım",
+                    "tur": "iş"
+                }
+            ]
+        }
+    ]
+}
